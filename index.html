@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Brick Manufacturer in Beed | SAIPRASAD BRICKS</title>
+
+<meta name="description" content="Saiprasad Bricks is a premium brick manufacturer in Georai Beed Maharashtra supplying red clay bricks fly ash bricks and wire cut bricks across Marathwada.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<script defer src="https://cdn.jsdelivr.net/npm/three@0.150.1/build/three.min.js"></script>
+
+<style>
+
+:root{
+
+--clay:#b04122;
+--orange:#e36d2b;
+--gold:#ffd700;
+--dark:#1c1208;
+
+}
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+body{
+
+font-family:Poppins;
+background:#111;
+color:#fff;
+line-height:1.6;
+
+}
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+top:0;
+width:100%;
+background:#1c1208;
+display:flex;
+justify-content:center;
+gap:30px;
+padding:12px;
+z-index:1000;
+
+}
+
+nav a{
+color:#ffd700;
+text-decoration:none;
+font-weight:500;
+}
+
+/* HERO */
+
+#hero{
+
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.9)),
+url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800");
+
+background-size:cover;
+background-position:center;
+
+}
+
+.hero-content{
+
+max-width:600px;
+
+}
+
+.hero-content h1{
+
+font-family:"Playfair Display";
+font-size:52px;
+color:#ffd700;
+
+}
+
+.tagline{
+
+margin:15px 0;
+color:#ffa959;
+
+}
+
+.cta{
+
+padding:14px 32px;
+border:none;
+background:#ffd700;
+color:#7e3e21;
+font-weight:bold;
+border-radius:40px;
+cursor:pointer;
+
+}
+
+/* SECTION */
+
+section{
+
+padding:80px 20px;
+text-align:center;
+
+}
+
+section h2{
+
+font-family:"Playfair Display";
+color:#ffd700;
+margin-bottom:20px;
+
+}
+
+/* PRODUCTS */
+
+.products{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+max-width:1000px;
+margin:auto;
+
+}
+
+.card{
+
+background:#2b1a0e;
+padding:25px;
+border-radius:10px;
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+/* 3D */
+
+#brick3d canvas{
+
+width:260px !important;
+height:160px !important;
+background:#221406;
+border-radius:10px;
+
+}
+
+/* ORDER */
+
+#order-form{
+
+display:flex;
+flex-direction:column;
+gap:10px;
+max-width:400px;
+margin:auto;
+
+}
+
+#order-form input,
+#order-form textarea{
+
+padding:10px;
+border-radius:6px;
+border:1px solid #b04122;
+background:#1b1209;
+color:white;
+
+}
+
+#order-form button{
+
+background:#ffd700;
+border:none;
+padding:12px;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+
+}
+
+/* CONTACT */
+
+.phone-list{
+
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+
+}
+
+.phone-link{
+
+color:#ffd700;
+text-decoration:none;
+border:1px solid #ffd700;
+padding:10px 18px;
+border-radius:8px;
+
+}
+
+/* MAP */
+
+iframe{
+
+width:100%;
+max-width:450px;
+height:250px;
+border-radius:10px;
+border:none;
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:#1c1208;
+text-align:center;
+padding:30px;
+margin-top:40px;
+
+}
+
+/* WHATSAPP FLOAT */
+
+.whatsapp{
+
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+color:white;
+box-shadow:0 6px 20px rgba(0,0,0,.4);
+
+}
+
+@media(max-width:700px){
+
+.hero-content h1{
+font-size:36px;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<nav>
+
+<a href="#hero">Home</a>
+<a href="#legacy">Legacy</a>
+<a href="#products">Products</a>
+<a href="#order">Order</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+
+<section id="hero">
+
+<div class="hero-content">
+
+<h1>SAIPRASAD BRICKS</h1>
+
+<div class="tagline">
+Family Brick Manufacturer Since 2010
+</div>
+
+<a href="#order"><button class="cta">Order Bricks</button></a>
+
+</div>
+
+</section>
+
+
+<section id="legacy">
+
+<h2>Our Legacy</h2>
+
+<p>
+
+Saiprasad Bricks is a trusted brick manufacturer in Georai Beed Maharashtra.
+
+For more than 15 years we have supplied high-strength kiln fired bricks to
+contractors, builders and construction projects across Marathwada.
+
+</p>
+
+</section>
+
+
+<section id="products">
+
+<h2>Our Products</h2>
+
+<div class="products">
+
+<div class="card">
+<h3>Red Clay Bricks</h3>
+<p>Traditional kiln fired bricks known for durability.</p>
+</div>
+
+<div class="card">
+<h3>Fly Ash Bricks</h3>
+<p>Eco friendly bricks with high compressive strength.</p>
+</div>
+
+<div class="card">
+<h3>Wire Cut Bricks</h3>
+<p>Machine cut bricks for precise construction.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="brick3d">
+
+<h2>Our Craftsmanship</h2>
+
+<canvas id="brick-canvas"></canvas>
+
+</section>
+
+
+<section id="order">
+
+<h2>Order Bricks</h2>
+
+<form id="order-form">
+
+<input type="text" id="name" placeholder="Name" required>
+
+<input type="number" id="qty" placeholder="Quantity" required>
+
+<textarea id="address" placeholder="Delivery Address"></textarea>
+
+<button type="submit">
+Send Order via WhatsApp
+</button>
+
+</form>
+
+</section>
+
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<div class="phone-list">
+
+<a class="phone-link" href="tel:+918766501617">8766501617</a>
+
+<a class="phone-link" href="tel:+919509100200">9509100200</a>
+
+<a class="phone-link" href="tel:+919504040509">9504040509</a>
+
+</div>
+
+<br>
+
+<iframe
+src="https://www.google.com/maps?q=Georai%20Beed&output=embed">
+</iframe>
+
+</section>
+
+
+<footer>
+
+SAIPRASAD BRICKS  
+© <span id="year"></span>
+
+</footer>
+
+
+<a class="whatsapp" href="https://wa.me/919509100200" target="_blank">
+<i class="fa-brands fa-whatsapp"></i>
+</a>
+
+
+<script>
+
+/* YEAR */
+
+document.getElementById("year").textContent=new Date().getFullYear();
+
+
+/* WHATSAPP ORDER */
+
+document.getElementById("order-form").addEventListener("submit",function(e){
+
+e.preventDefault()
+
+let name=document.getElementById("name").value
+let qty=document.getElementById("qty").value
+let address=document.getElementById("address").value
+
+let msg=`Hello Saiprasad Bricks.
+
+Name: ${name}
+Quantity: ${qty}
+Address: ${address}`
+
+window.open("https://wa.me/919509100200?text="+encodeURIComponent(msg))
+
+})
+
+
+/* THREEJS BRICK */
+
+const canvas=document.getElementById("brick-canvas")
+
+const scene=new THREE.Scene()
+
+const camera=new THREE.PerspectiveCamera(40,260/160,0.1,100)
+
+camera.position.z=12
+
+const renderer=new THREE.WebGLRenderer({canvas})
+
+renderer.setSize(260,160)
+
+const geometry=new THREE.BoxGeometry(7,2.5,3.5)
+
+const material=new THREE.MeshPhongMaterial({color:0xb04122})
+
+const brick=new THREE.Mesh(geometry,material)
+
+scene.add(brick)
+
+const light=new THREE.PointLight(0xffaa66,1.5)
+
+light.position.set(10,10,10)
+
+scene.add(light)
+
+function animate(){
+
+brick.rotation.y+=0.01
+
+renderer.render(scene,camera)
+
+requestAnimationFrame(animate)
+
+}
+
+animate()
+
+</script>
+
+</body>
+</html>
